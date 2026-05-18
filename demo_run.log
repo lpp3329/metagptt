@@ -1,0 +1,4 @@
+2025-11-13 17:20:14.990 | INFO     | metagpt.const:get_metagpt_package_root:15 - Package root set to /Users/laukik/metagpt-demo/MetaGPT
+2025-11-13 17:20:14.990 | INFO     | metagpt.const:get_metagpt_package_root:15 - Package root set to /Users/laukik/metagpt-demo/MetaGPT
+2025-11-13 17:20:17.766 | INFO     | __main__:main:127 - write a function that calculates the product of a list
+2025-11-13 17:20:17.802 | INFO     | metagpt.team:invest:96 - Investment: $3.0.
